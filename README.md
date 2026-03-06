@@ -4,7 +4,8 @@ A clean, two-line prompt theme for [Oh My Zsh](https://ohmyz.sh/), ported from t
 
 ## Screenshot
 
-![Bobby ZSH Theme](screenshot.png)
+<img width="752" height="864" alt="bobby-zsh-theme-iterm2" src="https://github.com/user-attachments/assets/bd68f176-3a79-4bcd-9f26-ce1ef8583ca0" />
+
 
 ## Features
 
