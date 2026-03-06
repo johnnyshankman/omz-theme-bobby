@@ -1,6 +1,6 @@
 # Bobby ZSH Theme
 
-A clean, two-line prompt theme for [Oh My Zsh](https://ohmyz.sh/), ported from the [bash-it](https://github.com/Bash-it/bash-it) "bobby" theme.
+A clean, two-line prompt theme for [Oh My Zsh](https://ohmyz.sh/), ported from the bash-it ["bobby" theme](https://bash-it.readthedocs.io/en/latest/themes-list/#bobby).
 
 ## Screenshot
 
